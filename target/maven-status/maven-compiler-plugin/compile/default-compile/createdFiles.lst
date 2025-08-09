@@ -1,0 +1,7 @@
+com\islamicquiz\controllers\QuizController.class
+com\islamicquiz\models\Question.class
+com\islamicquiz\controllers\MainController.class
+com\islamicquiz\HelloApplication.class
+com\islamicquiz\models\QuestionBank.class
+utils\ScoreManager.class
+com\islamicquiz\controllers\ResultController.class

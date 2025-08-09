@@ -1,0 +1,70 @@
+/* Fond principal avec transparence et couleur verte foncée */
+.root {
+    -fx-background-color: rgba(0, 100, 0, 0.8); /* vert foncé transparent */
+}
+
+/* Titre principal */
+.title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(212, 175, 55, 0.9); /* couleur dorée avec transparence */
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.7), 3,0.0,0,1 );
+    -fx-padding: 10 0 20 0;
+}
+
+/* Texte des questions */
+.question {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(255, 255, 240, 0.9); /* blanc cassé transparent */
+    -fx-text-alignment: center;
+}
+
+/* Timer */
+.timer {
+    -fx-font-size: 18px;
+    -fx-text-fill: rgba(212, 175, 55, 0.85); /* doré doux */
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 10 0;
+}
+
+/* Résultats */
+.result {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(255, 255, 240, 0.95);
+}
+
+.highscore {
+    -fx-font-size: 18px;
+    -fx-text-fill: rgba(212, 175, 55, 0.9);
+}
+
+/* Boutons stylés */
+.button {
+    -fx-font-size: 16px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20 10 20;
+    -fx-background-color: rgba(212, 175, 55, 0.9); /* doré transparent */
+    -fx-text-fill: rgba(0, 50, 0, 0.9); /* vert foncé */
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 5, 0, 0, 1);
+    -fx-border-color: rgba(0, 50, 0, 0.8);
+    -fx-border-width: 2;
+}
+
+.button:hover {
+    -fx-background-color: rgba(255, 223, 0, 1); /* doré vif au survol */
+    -fx-text-fill: rgba(0, 40, 0, 1);
+}
+
+/* Espacement collé sans trop de marge */
+.vbox {
+    -fx-spacing: 10;
+    -fx-padding: 15;
+}
+
+/* Alignement et taille des boutons */
+.button:focused {
+    -fx-border-color: rgba(255, 223, 0, 1);
+}
